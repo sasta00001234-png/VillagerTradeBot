@@ -16,7 +16,7 @@ jobs:
       - name: Build with Gradle
         run: ./gradlew build
       - name: Upload JAR
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         with:
           name: villagerbot-mod
           path: build/libs/villagerbot-1.0.0.jar
