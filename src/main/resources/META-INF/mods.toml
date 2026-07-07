@@ -1,0 +1,31 @@
+modLoader="javafxmod"
+loaderVersion="[43,)"
+license="MIT"
+showAsResourcePack=false
+
+[[mods]]
+modId="villagerbot"
+version="${file.jarVersion}"
+displayName="Villager Trade Bot"
+logoFile="icon.png"
+credits="Created for Automatic Villager Trading"
+authors="Modder"
+description="""
+Otomatik olarak köylülerle ticaret yapan bot modu.
+Çevresi sandıkları tarar, köylüleri bulur ve otomatik ticaret yapar.
+Zümrütleri otomatik olarak toplar.
+"""
+
+[[dependencies.villagerbot]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.21.1,1.22)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.villagerbot]]
+    modId="forge"
+    mandatory=true
+    versionRange="[53,)"
+    ordering="NONE"
+    side="BOTH"
